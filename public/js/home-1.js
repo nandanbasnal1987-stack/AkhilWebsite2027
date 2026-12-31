@@ -1,0 +1,1 @@
+(function(){var r=document.documentElement;if(!r.classList.contains("intro"))return;var h=document.getElementById("hdr"),n=document.querySelector(".notice");r.style.setProperty("--toph",((h?h.offsetHeight:0)+(n?n.offsetHeight:0))+"px");})();
